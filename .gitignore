@@ -1,0 +1,20 @@
+# Dependencias (Nunca se suben porque son miles de archivos que se regeneran)
+node_modules/
+
+# Compilación (Archivos que genera TypeScript al convertir a JS)
+dist/
+build/
+out/
+
+# Seguridad (Aquí van tus contraseñas de base de datos en el futuro)
+.env
+.env.local
+
+# Logs (Registros de errores del sistema)
+*.log
+npm-debug.log*
+
+# Archivos temporales de Editores (VS Code, Windows, Mac)
+.vscode/
+.DS_Store
+Thumbs.db
